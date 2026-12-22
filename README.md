@@ -1,20 +1,8 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Dr. Keerthana Kota, urologist
 
-# Run and deploy your AI Studio app
+Website for Dr. Keerthana Kota, consultant urologist at Susheela Hospital, Kothapet, Hyderabad.
 
-This contains everything you need to run your app locally.
+- `npm run dev`: local server
+- `npm run build`: builds and prerenders every page into `dist/`. Set `SITE_URL` to the public address to fill in canonical tags, share tags and the sitemap.
 
-View your app in AI Studio: https://ai.studio/apps/a2fc51a0-8e49-46bc-9a31-5ecf586652e1
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Pushing to `main` deploys a preview to GitHub Pages. It stays hidden from search engines (`noindex`) until the doctor approves the site. Facts still to confirm are in `DOCTOR_TO_CONFIRM.md`; design rules are in `DESIGN.md`.
