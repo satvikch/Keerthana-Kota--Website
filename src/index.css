@@ -78,6 +78,29 @@
 .sheet a:not(.btn) { font: 400 2.2rem/1.1 var(--head); padding: 14px 0; border-bottom: 2px solid color-mix(in srgb, var(--d) 18%, transparent); }
 .sheet .btn { margin-top: 28px; }
 @keyframes rise { from { transform: translateY(100%); } }
+
+/* The menu under "What she treats": a sample cup that fills to the problem you point at. */
+.links > a, .has-cup > a { white-space: nowrap; } @media (max-width: 1180px) { .head .wrap { gap: 16px; } .links { gap: 0; } .links > a, .has-cup > a { padding-inline: 10px; } .has-cup > a { padding-right: 0; } }
+.has-cup { display: flex; align-items: center; } .has-cup > a { padding-right: 2px; } .has-cup > a::after { right: 2px; }
+.arrow { display: grid; place-items: center; width: 34px; height: 44px; } .arrow svg { width: 19px; transition: rotate .35s var(--out); } .arrow[aria-expanded="true"] svg { rotate: 180deg; }
+.cup-menu { position: absolute; z-index: 2; top: calc(100% + 2px); right: 0; width: min(100%, 760px); display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 0 34px; padding: 30px 30px 18px; color: var(--d); background: var(--l); border-radius: 34px 30px 38px 32px; box-shadow: 0 26px 60px -18px color-mix(in srgb, var(--d) 48%, transparent); max-height: calc(100svh - 96px); overflow: auto; animation: pour .5s var(--out); }
+.cup-menu[hidden] { display: none; } .cup-menu::before { content: ""; position: absolute; }
+.has-cup:has(.cup-menu:not([hidden]))::before { content: ""; position: absolute; top: calc(100% - 18px); right: 0; width: min(100%, 760px); height: 24px; }
+@keyframes pour { from { opacity: 0; transform: translateY(-14px); } }
+.cup { position: relative; margin: 6px 0 10px; }
+.glass-in { position: absolute; inset: 0; overflow: hidden; border: 3px solid var(--d); border-top: 0; border-radius: 4px 4px 38px 38px; }
+.water { position: absolute; inset: 0; background: var(--m); transform: translateY(calc(var(--at) * 100%)); transition: transform .8s cubic-bezier(.3, 1.3, .5, 1); }
+.water svg { position: absolute; left: 0; bottom: calc(100% - 2px); width: 200%; height: 16px; fill: var(--m); animation: slosh 4s linear infinite; } @keyframes slosh { to { transform: translateX(-50%); } }
+.float { position: absolute; left: 0; right: 0; top: calc(var(--at) * 100%); height: 0; pointer-events: none; transition: top .8s cubic-bezier(.3, 1.3, .5, 1); }
+.float .mood { position: absolute; left: 50%; top: -58px; width: 82px; margin-left: -34px; animation: bobup 2.6s ease-in-out infinite; } @keyframes bobup { 50% { transform: translateY(7px) rotate(-4deg); } }
+.tick { position: absolute; left: 3px; width: 20px; height: 3px; margin-top: -1px; border-radius: 0 3px 3px 0; background: var(--d); transition: width .35s var(--out); } .tick.on { width: 40px; }
+.links .cup-menu a { display: grid; grid-template-columns: 50px 1fr; gap: 16px; align-items: center; min-height: 66px; padding: 5px 16px 5px 10px; border-radius: 20px 24px 19px 23px; transition: background .25s; } .links .cup-menu a::after { content: none; }
+.links .cup-menu ul a:is(:hover, :focus-visible) { background: var(--m); }
+.cup-menu .mark { width: 50px; height: 50px; grid-row: auto; } .cup-menu b { display: block; font: 400 1.32rem/1.1 var(--head); } .cup-menu small { display: block; margin-top: 4px; font-size: 1rem; font-weight: 450; }
+.cup-end { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 12px; padding-top: 8px; border-top: 2px solid color-mix(in srgb, var(--d) 16%, transparent); } .links .cup-end a { display: inline-flex; min-height: 44px; padding: 0; border-radius: 4px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.sheet-row { display: grid; grid-template-columns: 1fr 60px; align-items: center; border-bottom: 2px solid color-mix(in srgb, var(--d) 18%, transparent); } .sheet .sheet-row > a { border: 0; } .sheet-row > .arrow { width: 60px; height: 60px; justify-content: end; } .sheet-row .arrow svg { width: 30px; } .sheet-row > div { grid-column: 1 / -1; }
+.sheet-sub { padding: 0 0 14px; } .sheet .sheet-sub a { display: flex; align-items: center; gap: 14px; min-height: 52px; padding: 4px 0; border: 0; font: 500 1.12rem/1.2 var(--text, inherit); } .sheet-sub .mark { width: 38px; height: 38px; flex: none; }
+@media (prefers-reduced-motion: reduce) { .cup-menu, .water svg, .float .mood { animation: none; } .water, .float, .tick, .arrow svg { transition: none; } }
 @media (max-width: 1080px) { .links { display: none; } .menu-btn { display: block; } }
 @media (max-width: 600px) { .head.away:not(.open) .brand span { display: none; } .head.away:not(.open) .wrap > .btn { display: inline-flex; } .head { height: 68px; margin-bottom: -68px; } .head .wrap::before { inset: 6px -12px; } .head .wrap { gap: 12px; } .head:not(.away) .wrap > .btn, .head.open .wrap > .btn { display: none; } }
 
