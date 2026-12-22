@@ -1,4 +1,5 @@
 @import "tailwindcss";
+:root { color-scheme: only light; }
 
 /* Water and one stone. d = deep, l = light, m = water, s = stone. Components use only these. */
 :root, [data-tone="plum"] { --d:#35134a; --l:#fbf7ff; --m:#cfb2f0; --s:#ffb06b; }
@@ -193,7 +194,7 @@ html:not(.js) .between { background: linear-gradient(90deg, var(--l) 50%, var(--
 .mood { width: clamp(76px, 7.500vw, 112px); overflow: visible; margin: -6px -6px 0 0; transform-origin: 50% 90%; animation: plop .5s var(--out); }
 @keyframes plop { from { transform: translateY(-14px) scale(.9, 1.12); } 55% { transform: scale(1.08, .92); } }
 .answer .big { font: 400 clamp(1.35rem, 1.750vw, 1.700rem)/1.32 var(--head); }
-.answer h3 { font: 700 1.05rem/1.3 var(--text); letter-spacing: 0; margin-bottom: 4px; }
+.answer h3 { font: 600 1.05rem/1.3 var(--text); letter-spacing: 0; margin-bottom: 4px; }
 .answer .now { background: var(--s); margin: 0 -12px -10px; padding: 16px 22px 18px; border-radius: 30px 24px 32px 26px; }
 .small { margin-top: 14px; font-size: 1rem; color: color-mix(in srgb, var(--l) 82%, var(--d)); }
 @media (max-width: 899px) { .quiet-guide .wrap { grid-template-columns: 1fr; } .answer { flex: 1 0 100%; margin: 2px 0 10px; border-radius: 34px 28px 36px 26px; padding: 20px 22px; } .answer .in { min-height: 0; gap: 16px; } .answer .now { margin: 0 -10px -8px; padding: 14px 18px; } .pebbles { gap: 9px; } .pebbles button { padding: 11px 17px; } }
@@ -352,7 +353,7 @@ html:not(.js) .stream { --run: 1; }
 .book { padding: clamp(48px, 6vw, 96px) 0 clamp(72px, 9vw, 130px); scroll-margin-top: 60px; }
 .book .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px clamp(40px, 8vw, 130px); }
 .book .big { margin: 24px 0 36px; max-width: 28rem; }
-.book dl { display: grid; gap: 14px; } .book dt { font-weight: 700; color: var(--m); }
+.book dl { display: grid; gap: 14px; } .book dt { font-weight: 600; color: var(--m); }
 .book form { background: var(--l); color: var(--d); border-radius: 58px 46px 62px 50px / 50px 62px 48px 58px; padding: clamp(28px, 4vw, 56px); display: grid; gap: 22px; align-self: start; }
 .book form > label { display: grid; gap: 6px; font-weight: 600; }
 .book input:not([type=radio]) { min-height: 56px; width: 100%; background: var(--tint); border: 2px solid var(--soft); border-radius: 20px 17px 22px 18px; padding: 0 18px; font-weight: 500; font-size: 1.125rem; }

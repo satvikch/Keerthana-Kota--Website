@@ -22,10 +22,10 @@ export const doctor = {
 };
 
 export const pages = [
-  { path: '/', label: 'Home', title: 'Dr. Keerthana Kota | Urologist in Kothapet, LB Nagar, Hyderabad', description: 'Kidney stones, prostate trouble, leaks, infections and fertility worries, explained without the Latin by Dr. Keerthana Kota, urologist at Susheela Hospital, Kothapet.' },
-  { path: '/about', label: 'About', title: 'About Dr. Keerthana Kota | Urologist, Hyderabad', description: 'Meet Dr. Keerthana Kota, MBBS, MS, DNB (Urology), a consultant urologist at Susheela Hospital, Kothapet, Hyderabad, and see how she runs a first visit.' },
-  { path: '/expertise', label: 'What she treats', title: 'What a urologist treats | Dr. Keerthana Kota', description: 'Kidney stones, prostate, bladder leaks, urine infections, male fertility and early cancer checks with Dr. Keerthana Kota at Susheela Hospital, Kothapet, Hyderabad.' },
-  { path: '/patient-info', label: 'Your questions', title: 'Urology questions answered | Dr. Keerthana Kota', description: 'Plain answers on blood in urine, stones, prostate and your first urology visit, and when to go to hospital straight away.' },
+  { path: '/', label: 'Home', title: 'Dr. Keerthana Kota | Urologist in Kothapet, Hyderabad', description: 'Stones, leaks, prostate and fertility worries, in plain words from Dr. Keerthana Kota, urologist at Susheela Hospital, Kothapet.' },
+  { path: '/about', label: 'About', title: 'About Dr. Keerthana Kota | Urologist, Hyderabad', description: 'Dr. Keerthana Kota, MBBS, MS, DNB (Urology), is a consultant urologist at Susheela Hospital, Kothapet. How she runs a first visit.' },
+  { path: '/expertise', label: 'What she treats', title: 'What a urologist treats | Dr. Keerthana Kota', description: 'Stones, prostate, leaks, urine infections, male fertility and cancer checks with Dr. Keerthana Kota, Susheela Hospital, Kothapet.' },
+  { path: '/patient-info', label: 'Your questions', title: 'Urology questions answered | Dr. Keerthana Kota', description: 'Plain answers on blood in urine, stones, the prostate and your first urology visit, plus the signs that mean go to hospital straight away.' },
   { path: '/contact', label: 'Contact', title: 'Book a visit | Dr. Keerthana Kota, Urologist', description: 'Ask for a visit with Dr. Keerthana Kota, consultant urologist at Susheela Hospital, SRK Puram, Kothapet. Call 040 2403 3151.' },
 ];
 
@@ -96,7 +96,7 @@ const ask = doctor.email ? `Write to ${doctor.email}` : 'Ask at the clinic';
 export type Legal = { path: string; label: string; title: string; description: string; head: string; short: string; parts: { head: string; body: string[] }[] };
 export const legal: Legal[] = [
   {
-    path: '/privacy', label: 'Privacy', title: 'Privacy | Dr. Keerthana Kota', description: 'What this website does with your name, your number and the problem you tapped on. Short version: very little.',
+    path: '/privacy', label: 'Privacy', title: 'Privacy: what this website keeps | Dr. Keerthana Kota', description: 'What this website does with your name, your number and the problem you tapped on. The short version: no cookies, no tracking, very little.',
     head: 'What happens to what you type',
     short: 'This website doesn’t save what you type or tap. It has no cookies, no adverts and no visitor tracking. Your name and number go to the clinic only if you press send in WhatsApp.',
     parts: [
@@ -109,7 +109,7 @@ export const legal: Legal[] = [
     ],
   },
   {
-    path: '/disclaimer', label: 'Medical disclaimer', title: 'Medical disclaimer | Dr. Keerthana Kota', description: 'What the health information on this website can and can’t do for you, and when to get help straight away.',
+    path: '/disclaimer', label: 'Medical disclaimer', title: 'Medical disclaimer | Dr. Keerthana Kota, Urologist', description: 'What the health information on this website can and can’t do for you, why it isn’t a diagnosis, and when to get help straight away.',
     head: 'A website can’t examine you',
     short: 'Everything here is general information. It can help you decide what to ask. It can’t tell you what you have or what treatment you need.',
     parts: [

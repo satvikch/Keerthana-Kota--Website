@@ -23,7 +23,7 @@ export function Stone() {
       </div>
       <div className="foot">
         <div className="who"><span className="face"><Doctor crop /></span><NameBlock /></div>
-        <p aria-live="polite">{broken ? 'That’s roughly the job. A laser can often do it through a thin camera, with no cuts.' : 'Kidney stones are her department. So are prostates, leaks and the loo at 3 am.'}</p>
+        <p aria-live="polite">{broken ? 'That’s roughly the job. A laser can often do it through a thin camera, with no cuts.' : 'Kidney stones are her department. So are prostate trouble, leaks and the loo at 3 am.'}</p>
         <Book />
       </div>
     </section>

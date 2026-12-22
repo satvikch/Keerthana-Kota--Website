@@ -194,7 +194,8 @@ export function BookForm() {
       <div className="wrap">
         <div><Bob id="book-h">Leave a name. Keep the story.</Bob><p className="big">The clinic only needs to know who to call. The rest can wait for the room.</p>
           <dl>{doctor.phone && <div><dt>Call</dt><dd><a href={`tel:+91${doctor.phone.slice(1)}`}>{doctor.phoneShown}</a></dd></div>}<div><dt>Where</dt><dd>Susheela Hospital<br />{doctor.street}<br />{doctor.city} {doctor.postcode}<br /><a href={doctor.map} target="_blank" rel="noopener">Get directions<span className="sr-only"> (opens Google Maps)</span></a></dd></div>{doctor.hours && <div><dt>When</dt><dd>{doctor.hours}</dd></div>}</dl></div>
-        <form onSubmit={send} noValidate>
+        {/* POST, so a name and number never land in the address bar if scripts fail. */}
+        <form method="post" onSubmit={send} noValidate>
           <label>Your name<input name="name" autoComplete="name" aria-invalid={!!err.name} aria-describedby={err.name ? 'e-n' : undefined} />{err.name && <em id="e-n">{err.name}</em>}</label>
           <label>Mobile number<input name="phone" type="tel" inputMode="tel" autoComplete="tel" aria-invalid={!!err.phone} aria-describedby={err.phone ? 'e-p' : undefined} />{err.phone && <em id="e-p">{err.phone}</em>}</label>
           <fieldset><legend>Best time</legend>{['Morning', 'Afternoon', 'Any time'].map((t, i) => <label key={t}><input type="radio" name="time" value={t} defaultChecked={i === 2} /><span>{t}</span></label>)}</fieldset>

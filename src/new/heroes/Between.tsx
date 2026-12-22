@@ -45,7 +45,7 @@ export function Between() {
       </h1>
       <Doctor />
       <div className="lead">
-        <p>Stones, leaks, prostates, the bedroom. All of it is her day job.</p>
+        <p>Stones, leaks, prostate trouble, the bedroom. All of it is her day job.</p>
         <div className="acts"><Book /><a className="btn quiet" href="#quiet"><span>Check it privately</span></a></div>
       </div>
       <div className="right"><button type="button" className="more" onClick={() => setPlaying(!playing)}>{playing ? 'Pause' : 'Play'}<span className="sr-only"> the changing headline</span></button><NameBlock /></div>

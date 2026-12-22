@@ -36,7 +36,7 @@ export const TreatsTop = () => (
     <div className="wrap"><Bob as="h1">From the first sip to the last drop</Bob><p className="big">Kidneys, bladder and the pipes between them, in women, men and children. Tap a stop to read about it.</p></div>
     <nav className="route" aria-label="Jump to a problem">
       <svg className="w" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 150Q110 -10 240 150T480 150T720 150T960 150T1200 150T1460 150" /><path className="run" pathLength={1} d="M-20 150Q110 -10 240 150T480 150T720 150T960 150T1200 150T1460 150" /></svg>
-      <ul>{stops.map(([id, label]) => <li key={id}><a href={`#${id}`} aria-label={treats.find((t) => t.id === id)!.name}><Mark id={id} /><span>{label}</span></a></li>)}</ul>
+      <ul>{stops.map(([id, label]) => <li key={id}><a href={`#${id}`}><Mark id={id} /><span>{label}</span><span className="sr-only">: {treats.find((t) => t.id === id)!.name}</span></a></li>)}</ul>
     </nav>
   </section>
 );
