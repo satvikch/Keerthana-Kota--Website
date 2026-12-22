@@ -7,5 +7,6 @@ import App from './App.tsx';
 import './index.css';
 
 const root = document.getElementById('root')!;
-const app = <StrictMode><BrowserRouter><App /></BrowserRouter></StrictMode>;
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '');
+const app = <StrictMode><BrowserRouter basename={basename}><App /></BrowserRouter></StrictMode>;
 if (root.firstElementChild) hydrateRoot(root, app); else createRoot(root).render(app);
